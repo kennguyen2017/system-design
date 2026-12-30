@@ -1,0 +1,179 @@
+/* Warm cream editorial paper light theme + deep slate dark theme */
+:root {
+  --paper: #f4ebe0;
+  --paper-2: #f7efe4;
+  --sheet: #f9f2e8;
+  --card: #f8f0e6;
+  --card-2: #f6eee3;
+  --stage-bg: #faf3e9;
+  --node-bg: #fbf7f1;
+  --grid-dot: #dfd5c6;
+
+  --line: #ddd3c5;
+  --line-soft: #e6ddd0;
+  --line-strong: #c6bbac;
+  --edge: #46413b;
+  --wire: #2e2a25;
+  --wire-muted: #b0a698;
+
+  --ink: #1d1b18;
+  --ink-2: #34302b;
+  --muted: #6f6961;
+  --muted-2: #8b847a;
+
+  --drop: rgba(29, 27, 24, 0.92);
+  --drop-2: rgba(52, 48, 43, 0.28);
+  --stroke: #1d1b18;
+  --stroke-2: #34302b;
+  --stroke-on: #1d1b18;
+
+  /* Accent & semantic pastels */
+  --green: #cfe3b2;
+  --green-2: #b2d491;
+  --green-3: #3fa456;
+  --green-ink: #1f3b1c;
+  --green-soft: #e7efd9;
+  --green-line: #8ab86b;
+
+  --blue: #d6e5f6;
+  --blue-2: #a9c5e8;
+  --blue-strong: #2b5bd7;
+  --blue-strong-ink: #fbf7f1;
+  --blue-ink: #183a68;
+  --blue-line: #6b96ce;
+
+  --orange: #fcdcbd;
+  --orange-2: #f2bc89;
+  --orange-strong: #d0683a;
+  --orange-ink: #6d3111;
+  --orange-line: #d58b57;
+
+  --amber: #fbe5bd;
+  --amber-ink: #6d4a0c;
+  --amber-line: #d5a242;
+
+  --red: #f8d5cf;
+  --red-strong: #e5534b;
+  --red-ink: #7d241d;
+  --red-line: #cc6d64;
+
+  --violet: #e7ddf5;
+  --violet-2: #cbbae6;
+  --violet-ink: #412d78;
+  --violet-line: #9378c4;
+
+  --sand: #f6e6c9;
+  --sand-ink: #5a4622;
+  --sand-line: #c7ab7c;
+
+  --teal: #d3eee9;
+  --teal-ink: #145049;
+  --teal-line: #5aa99e;
+
+  --highlight: rgba(178, 212, 145, 0.72);
+  --hi-soft: rgba(255, 255, 255, 0.6);
+  --sh-ambient: rgba(80, 60, 35, 0.14);
+  --sh-deep: rgba(60, 40, 20, 0.24);
+  --chip-bg: rgba(251, 247, 241, 0.92);
+  --btn-bg: rgba(250, 245, 238, 0.85);
+  --btn-hover: #fffcf7;
+  --code-bg: #efe6d8;
+  --overlay-bg: rgba(29, 27, 24, 0.38);
+
+  --pop-shadow: 1.5px 2.5px 0 var(--drop);
+  --pop-shadow-sm: 1px 1.5px 0 var(--drop-2);
+  --card-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65), 0 1px 0 rgba(80, 60, 35, 0.06), 0 10px 24px -18px rgba(80, 60, 35, 0.35);
+  --sheet-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75), 0 1px 0 rgba(80, 60, 35, 0.06), 0 18px 40px -30px rgba(60, 40, 20, 0.45);
+
+  --radius: 12px;
+  --radius-sm: 8px;
+  --font: "JetBrains Mono", "Noto Sans JP", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --paper: #0b0c11;
+  --paper-2: #101218;
+  --sheet: #12141b;
+  --card: #151821;
+  --card-2: #101219;
+  --stage-bg: #0f1117;
+  --node-bg: #171a24;
+  --grid-dot: #232734;
+
+  --line: #232630;
+  --line-soft: #1b1e26;
+  --line-strong: #343947;
+  --edge: #9aa0ad;
+  --wire: #b9bfcc;
+  --wire-muted: #4b5060;
+
+  --ink: #f2f3f7;
+  --ink-2: #d2d6e0;
+  --muted: #9297a6;
+  --muted-2: #6f7484;
+
+  --drop: rgba(0, 0, 0, 0.65);
+  --drop-2: rgba(0, 0, 0, 0.48);
+  --stroke: #686e7f;
+  --stroke-2: #54596a;
+  --stroke-on: #62d26f;
+
+  --green: #183220;
+  --green-2: #3f9a4d;
+  --green-3: #62d26f;
+  --green-ink: #b9f0be;
+  --green-soft: #13251a;
+  --green-line: #3c864b;
+
+  --blue: #182741;
+  --blue-2: #2f5792;
+  --blue-strong: #3b6df0;
+  --blue-strong-ink: #f7f9ff;
+  --blue-ink: #b8d3ff;
+  --blue-line: #4975bd;
+
+  --orange: #352116;
+  --orange-2: #6b3b20;
+  --orange-strong: #e8834d;
+  --orange-ink: #ffd1b5;
+  --orange-line: #a45b33;
+
+  --amber: #332712;
+  --amber-ink: #f5cf84;
+  --amber-line: #9a742b;
+
+  --red: #36191a;
+  --red-strong: #e5534b;
+  --red-ink: #ffb3ac;
+  --red-line: #9e433e;
+
+  --violet: #261f40;
+  --violet-2: #463a72;
+  --violet-ink: #d4c6ff;
+  --violet-line: #6d5aa6;
+
+  --sand: #2e2618;
+  --sand-ink: #ead4aa;
+  --sand-line: #7a643d;
+
+  --teal: #15302d;
+  --teal-ink: #a2e7de;
+  --teal-line: #368077;
+
+  --highlight: rgba(98, 210, 111, 0.28);
+  --hi-soft: rgba(255, 255, 255, 0.04);
+  --sh-ambient: rgba(0, 0, 0, 0.45);
+  --sh-deep: rgba(0, 0, 0, 0.72);
+  --chip-bg: rgba(21, 24, 33, 0.92);
+  --btn-bg: rgba(23, 26, 36, 0.9);
+  --btn-hover: #212534;
+  --code-bg: #1e2230;
+  --overlay-bg: rgba(0, 0, 0, 0.62);
+
+  --pop-shadow: 1.5px 2.5px 0 rgba(0, 0, 0, 0.7);
+  --pop-shadow-sm: 1px 1.5px 0 rgba(0, 0, 0, 0.5);
+  --card-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03), 0 1px 0 rgba(0, 0, 0, 0.4), 0 10px 24px -18px rgba(0, 0, 0, 0.8);
+  --sheet-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 1px 0 rgba(0, 0, 0, 0.5), 0 18px 40px -28px rgba(0, 0, 0, 0.9);
+  color-scheme: dark;
+}
